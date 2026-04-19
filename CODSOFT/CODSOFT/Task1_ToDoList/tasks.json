@@ -1,0 +1,22 @@
+[
+  {
+    "description": "go to the college",
+    "completed": true
+  },
+  {
+    "description": "complete AI and ML assignments",
+    "completed": true
+  },
+  {
+    "description": "go to temple and while coming from it buy medicine",
+    "completed": false
+  },
+  {
+    "description": "slept before 11 pm",
+    "completed": false
+  },
+  {
+    "description": "wake up at 6 am",
+    "completed": false
+  }
+]
